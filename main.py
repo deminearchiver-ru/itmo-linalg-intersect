@@ -12,7 +12,7 @@ import numpy as np
 Vec3 = tuple[float, float, float]
 
 
-# --- 1. Векторная алгебра (с нуля, без np.linalg / np.dot / np.cross) ---
+# --- Векторная алгебра ---
 
 
 def add(a: Vec3, b: Vec3) -> Vec3:
@@ -47,7 +47,7 @@ def norm(a: Vec3) -> float:
     return math.sqrt(dot(a, a))
 
 
-# --- 2. Геометрия прямой и плоскости в пространстве ---
+# --- Геометрия прямой и плоскости в пространстве ---
 
 
 def point_on_line(m0: Vec3, s: Vec3, t: float) -> Vec3:
@@ -88,7 +88,7 @@ def plane_grid(center: Vec3, n: Vec3, size: float) -> tuple[np.ndarray, ...]:
     return tuple(center[i] + uu * u[i] + vv * v[i] for i in range(3))
 
 
-# --- 3. Вывод расчётов и визуализация ---
+# --- Вывод расчётов и визуализация ---
 
 
 def fmt_pt(p: Vec3) -> str:
